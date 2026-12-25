@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep Liquid Glass Background -->
+    <path android:pathData="M0,0 L320,0 L320,180 L0,180 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF0F172A" android:offset="0.0" />
+                <item android:color="#FF1E3A8A" android:offset="0.5" />
+                <item android:color="#FF6D28D9" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft Ambient Glow -->
+    <path android:pathData="M160,90m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="120"
+                android:centerY="65"
+                android:gradientRadius="120"
+                android:type="radial">
+                <item android:color="#7738BDF8" android:offset="0.0" />
+                <item android:color="#22A855F7" android:offset="0.6" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Frosted Glass TV Frame -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M112,48 L208,48 Q218,48 218,58 L218,116 Q218,126 208,126 L112,126 Q102,126 102,116 L102,58 Q102,48 112,48 Z"
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="3.5" />
+
+    <!-- Diagonal Glass Reflection -->
+    <path
+        android:fillColor="#28FFFFFF"
+        android:pathData="M112,50 L166,50 L134,124 L112,124 Q104,124 104,116 L104,58 Q104,50 112,50 Z" />
+
+    <!-- Centered Play Prism -->
+    <path
+        android:fillColor="#F5FFFFFF"
+        android:pathData="M150,70 L178,87 L150,104 Z" />
+
+    <!-- Minimal Stand -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M134,136 L186,136 Q189,136 189,139 Q189,142 186,142 L134,142 Q131,142 131,139 Q131,136 134,136 Z" />
+</vector>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Glass TV</string>
+    <string name="accessibility_desc">Overrides Fire TV stock home screen with Glass TV while keeping Amazon Settings and Display Mirroring accessible.</string>
+</resources>
